@@ -1,0 +1,20 @@
+.stat-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+}
+
+.stat-item__label {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+}
+
+.stat-item__value {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  color: var(--color-primary);
+}

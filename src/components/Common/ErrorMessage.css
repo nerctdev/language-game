@@ -1,0 +1,19 @@
+.error-message {
+  text-align: center;
+  padding: var(--space-xl);
+  background: var(--color-wrong);
+  color: white;
+  border-radius: var(--radius-md);
+  margin: var(--space-md);
+}
+
+.error-message__title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-sm);
+}
+
+.error-message__text {
+  font-size: var(--text-base);
+  margin-bottom: var(--space-md);
+}

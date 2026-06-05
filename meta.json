@@ -1,0 +1,17 @@
+{
+  "name": "Language Game",
+  "description": "Learn vocabulary through a playful flashcard quiz. Pick topics, answer multiple-choice, earn streaks, and watch a friendly mascot react to your progress.",
+  "date": "2026-06-05",
+  "icon": "🦉",
+  "type": "web",
+  "tech": "Vite + React + TypeScript + Vitest",
+  "tags": [
+    "language",
+    "learning",
+    "game",
+    "education",
+    "vocabulary",
+    "flashcard",
+    "mascot"
+  ]
+}

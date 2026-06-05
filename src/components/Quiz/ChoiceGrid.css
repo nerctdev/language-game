@@ -1,0 +1,32 @@
+.choice-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.choice-grid > .choice-btn {
+  animation: btnStaggerIn 0.3s ease both;
+}
+
+.choice-grid > .choice-btn:nth-child(1) { animation-delay: 0.05s; }
+.choice-grid > .choice-btn:nth-child(2) { animation-delay: 0.1s; }
+.choice-grid > .choice-btn:nth-child(3) { animation-delay: 0.15s; }
+.choice-grid > .choice-btn:nth-child(4) { animation-delay: 0.2s; }
+
+@keyframes btnStaggerIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 360px) {
+  .choice-grid {
+    grid-template-columns: 1fr;
+  }
+}

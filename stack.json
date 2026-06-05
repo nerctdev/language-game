@@ -1,0 +1,43 @@
+{
+  "name": "Language Game",
+  "version": "1.0.0",
+  "description": "Flashcard-style vocabulary learning game with friendly mascot",
+  "stack": {
+    "runtime": "node >=18",
+    "build": {
+      "tool": "vite",
+      "version": "^6.1.0",
+      "plugin-react": "^4.4.0"
+    },
+    "language": {
+      "name": "typescript",
+      "version": "~5.7"
+    },
+    "framework": {
+      "name": "react",
+      "version": "^19.0.0",
+      "type": "SPA"
+    },
+    "testing": {
+      "vitest": "^3.0.5",
+      "@testing-library/react": "^16.2.0",
+      "@testing-library/jest-dom": "^6.6.3",
+      "jsdom": "^26.0.0"
+    },
+    "fonts": [
+      "Fredoka (Google Fonts)",
+      "Nunito (Google Fonts)"
+    ],
+    "animation": "CSS @keyframes + CSS transitions",
+    "audio": "Web Audio API (procedural tones)",
+    "mascot": "Inline SVG React component"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  }
+}

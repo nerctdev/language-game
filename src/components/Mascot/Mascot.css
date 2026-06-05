@@ -1,0 +1,90 @@
+.mascot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--anim-normal);
+}
+
+.mascot--small svg {
+  width: 48px;
+  height: 48px;
+}
+
+.mascot--medium svg {
+  width: 80px;
+  height: 80px;
+}
+
+.mascot--large svg {
+  width: 120px;
+  height: 120px;
+}
+
+/* Mood animations */
+.mascot--happy {
+  animation: mascotBounce 0.5s ease;
+}
+
+.mascot--sad {
+  animation: mascotDroop 0.4s ease forwards;
+}
+
+.mascot--excited {
+  animation: mascotWiggle 0.3s ease 3;
+}
+
+.mascot--celebrate {
+  animation: mascotSpin 0.6s ease;
+}
+
+@keyframes mascotBounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  40% { transform: translateY(-20px) scale(1.05); }
+  60% { transform: translateY(-10px); }
+}
+
+@keyframes mascotDroop {
+  0% { transform: scale(1) rotate(0); }
+  100% { transform: scale(0.9) rotate(-5deg); }
+}
+
+@keyframes mascotWiggle {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-10deg); }
+  75% { transform: rotate(10deg); }
+}
+
+@keyframes mascotSpin {
+  0% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.2) rotate(180deg); }
+  100% { transform: scale(1) rotate(360deg); }
+}
+
+/* Confetti sparkles for celebrate */
+.mascot__sparkle {
+  opacity: 0;
+}
+
+.mascot--celebrate .mascot__sparkle {
+  opacity: 1;
+  animation: sparklePop 0.5s ease forwards;
+}
+
+.mascot__sparkle:nth-child(1) { animation-delay: 0.1s; }
+.mascot__sparkle:nth-child(2) { animation-delay: 0.3s; }
+.mascot__sparkle:nth-child(3) { animation-delay: 0.5s; }
+
+@keyframes sparklePop {
+  0% {
+    opacity: 0;
+    transform: scale(0) translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.5) translateY(-10px);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0) translateY(-20px);
+  }
+}

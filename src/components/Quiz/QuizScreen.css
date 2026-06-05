@@ -1,0 +1,17 @@
+.quiz-screen {
+  padding: var(--space-lg) 0;
+  flex: 1;
+}
+
+.quiz-screen__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.quiz-screen__topic-name {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,35 @@
+.score-display {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.score-display__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  color: var(--color-text);
+}
+
+.score-display__value {
+  color: var(--color-primary);
+  font-size: var(--text-xl);
+}
+
+.score-display__streak {
+  background: var(--color-primary);
+  color: white;
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 360px) {
+  .score-display {
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+  }
+}
